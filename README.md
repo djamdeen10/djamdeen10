@@ -81,8 +81,8 @@ AgentMob is the project getting most of my nights right now. The rest — late-n
 ## Some numbers
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=djamdeen10&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="Djam Deen's GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=djamdeen10&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=6" alt="Most Used Languages" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=djamdeen10&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github" alt="Djam Deen's GitHub Stats" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs?username=djamdeen10&amp;layout=compact&amp;langs_count=4&amp;theme=dark_github" alt="Most Used Languages" />
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
