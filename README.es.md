@@ -11,7 +11,8 @@
 <a href="mailto:djamdeen10@gmail.com"><img src="https://img.shields.io/badge/-171717?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335" height="34" alt="Email" /></a>&nbsp;&nbsp;
 <a href="https://github.com/djamdeen10"><img src="https://img.shields.io/badge/-171717?style=flat-square&amp;logo=github&amp;logoColor=white" height="34" alt="GitHub" /></a>&nbsp;&nbsp;
 <a href="https://x.com/djamdeen10"><img src="https://img.shields.io/badge/-171717?style=flat-square&amp;logo=x&amp;logoColor=white" height="34" alt="X" /></a>&nbsp;&nbsp;
-<a href="https://www.facebook.com/djamdeen10"><img src="https://img.shields.io/badge/-171717?style=flat-square&amp;logo=facebook&amp;logoColor=1877F2" height="34" alt="Facebook" /></a>
+<a href="https://www.facebook.com/djamdeen10"><img src="https://img.shields.io/badge/-171717?style=flat-square&amp;logo=facebook&amp;logoColor=1877F2" height="34" alt="Facebook" /></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/djamdeen10"><img src="https://img.shields.io/badge/-171717?style=flat-square&amp;logo=instagram&amp;logoColor=E4405F" height="34" alt="Instagram" /></a>
 </p>
 
 </div>
@@ -81,8 +82,7 @@ AgentMob es el proyecto que se lleva la mayoría de mis noches ahora mismo. El r
 ## Algunos números
 
 <div align="center">
-  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=djamdeen10&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github" alt="Estadísticas de GitHub de Djam Deen" />
-  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs?username=djamdeen10&amp;layout=compact&amp;langs_count=4&amp;theme=dark_github" alt="Lenguajes más usados" />
+  <img width="100%" src="https://github-stats-extended.vercel.app/api?username=djamdeen10&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github" alt="Estadísticas de GitHub de Djam Deen" />
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
@@ -104,10 +104,6 @@ AgentMob es el proyecto que se lleva la mayoría de mis noches ahora mismo. El r
 **IA**<br/>
 <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&amp;logo=claude&amp;logoColor=fff" alt="Claude" /> <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&amp;logo=deepseek&amp;logoColor=fff" alt="DeepSeek" />
 
-</td>
-<td width="6%" align="center" valign="middle"><img src="assets/divider-v.svg" height="320" alt="" /></td>
-<td width="47%" valign="top">
-
 **Frontend**<br/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=000" alt="React" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=fff" alt="Next.js" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=fff" alt="Vite" />
 
@@ -116,6 +112,12 @@ AgentMob es el proyecto que se lleva la mayoría de mis noches ahora mismo. El r
 
 **Herramientas e infraestructura**<br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=fff" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=fff" alt="GitHub" /> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&amp;logo=vitest&amp;logoColor=fff" alt="Vitest" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=fff" alt="Cloudflare" />
+
+</td>
+<td width="6%" align="center" valign="middle"><img src="assets/divider-v.svg" height="520" alt="" /></td>
+<td width="47%" align="center" valign="middle">
+
+<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs?username=djamdeen10&amp;layout=pie&amp;langs_count=20&amp;theme=dark_github" alt="Lenguajes más usados" />
 
 </td>
 </tr>
@@ -187,7 +189,8 @@ Siempre estoy dispuesto a hablarlo. Lo más fácil es que me escribas.
 <a href="https://djamdeen.com/es"><img src="https://img.shields.io/badge/-djamdeen.com-171717?style=for-the-badge&amp;logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTMgMTJoMTgiLz48cGF0aCBkPSJNMTIgM2MzIDMuMiAzIDE0LjggMCAxOE0xMiAzYy0zIDMuMi0zIDE0LjggMCAxOCIvPjwvc3ZnPg==&amp;logoColor=white" alt="djamdeen.com" /></a>&nbsp;
 <a href="https://github.com/djamdeen10"><img src="https://img.shields.io/badge/-GitHub-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>&nbsp;
 <a href="https://x.com/djamdeen10"><img src="https://img.shields.io/badge/-X-171717?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>&nbsp;
-<a href="https://www.facebook.com/djamdeen10"><img src="https://img.shields.io/badge/-Facebook-171717?style=for-the-badge&amp;logo=facebook&amp;logoColor=1877F2" alt="Facebook" /></a>
+<a href="https://www.facebook.com/djamdeen10"><img src="https://img.shields.io/badge/-Facebook-171717?style=for-the-badge&amp;logo=facebook&amp;logoColor=1877F2" alt="Facebook" /></a>&nbsp;
+<a href="https://www.instagram.com/djamdeen10"><img src="https://img.shields.io/badge/-Instagram-171717?style=for-the-badge&amp;logo=instagram&amp;logoColor=E4405F" alt="Instagram" /></a>
 </p>
 
 <div align="center">
